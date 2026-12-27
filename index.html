@@ -49,6 +49,7 @@ footer{background:#111827;color:#d1d5db;padding:34px 20px}footer div{max-width:1
 <div class="option"><h4>🇪🇬 Egypt &amp; the Nile</h4><p>Pyramids, museums and river cruising. For ancient wonders at a golden pace.</p></div>
 <div class="option"><h4>🇬🇷 Athens, Greece</h4><p>Acropolis, food and island extensions. For culture lovers and city celebrators.</p></div>
 <div class="option"><h4>🇬🇧 Stonehenge &amp; Salisbury</h4><p>Close-to-home heritage weekend. For mixed-age groups, no long-haul.</p></div>
+<div class="option"><h4>🇪🇸 Marbella, Spain</h4><p>Old Town lanes, beaches, Puerto Banús and Sierra Blanca views. For sunshine, scenery and an easy celebration.</p></div>
 <div class="option"><h4>🏖️ Beach &amp; spa</h4><p>Rest, wellness and unhurried days. For the reset you have earned.</p></div>
 <div class="option"><h4>🏟️ Sports event city</h4><p>Build the 50th around a match or tournament you love. Fixture by enquiry.</p></div>
 <div class="option"><h4>🏠 Home / reunion base</h4><p>A celebration stay near family and mates, with experiences layered in.</p></div>
@@ -62,7 +63,20 @@ footer{background:#111827;color:#d1d5db;padding:34px 20px}footer div{max-width:1
 <div class="option"><h4>Your style</h4><p>Quiet &amp; grateful • joyful &amp; social • adventurous • faith-led • achievement celebration • proper rest</p></div>
 </div>
 <p style="margin-top:16px"><a class="btn" href="#enquiry">Build my Turning 50 enquiry</a></p></div>
-<input id="search" type="search" placeholder="Search Cappadocia, Ethiopia, Nile, Athens, Stonehenge…" aria-label="Search packages">
+
+<div class="featured" id="marbella" style="background:linear-gradient(120deg,#fff7ed,#eff6ff)"><span class="badge">Founder-inspired demo</span><h3 style="margin:10px 0 6px;font-size:28px">Marbella — sunshine, scenery &amp; slow celebration</h3>
+<p>Inspired by a trip Abiye enjoyed to Marbella, this demo idea covers the beautiful scenery between the Mediterranean and the Sierra Blanca mountains — whitewashed Old Town lanes, orange-tree squares, beaches and marina evenings. A natural fit for relaxation, anniversaries, reunions and milestone birthdays, including a Turning 50 with mates or family. <em>Demo only: no hotel partnership, price, date or availability is claimed.</em></p>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Marbella_-_Puerto_Ban%C3%BAs_06.jpg?width=1200" alt="Puerto Banús marina in Marbella, Spain" loading="lazy" style="width:100%;height:320px;object-fit:cover;border-radius:18px;margin:14px 0">
+<div class="options">
+<div class="option"><h4>🏘️ Old Town (Casco Antiguo)</h4><p>Plaza de los Naranjos, flower-pot lanes, tapas bars and shaded squares.</p></div>
+<div class="option"><h4>🏖️ Beaches &amp; promenade</h4><p>Unhurried beach days, seafront walks and sunset dinners.</p></div>
+<div class="option"><h4>⛵ Puerto Banús</h4><p>Marina views, yachts, cafés and an evening stroll along the Golden Mile.</p></div>
+<div class="option"><h4>⛰️ Sierra Blanca</h4><p>Mountain backdrop and viewpoints above the coast — scenery in every direction.</p></div>
+<div class="option"><h4>🚗 Day trips by enquiry</h4><p>Ronda, Gibraltar or Málaga could be layered in, subject to route and timing in a real quote.</p></div>
+<div class="option"><h4>🎉 Milestone fit</h4><p>Relaxed celebration base for couples, mates, family groups and landmark birthdays.</p></div>
+</div>
+<p style="margin-top:16px"><a class="btn" href="#enquiry">Build my Marbella enquiry</a></p></div>
+<input id="search" type="search" placeholder="Search Marbella, Cappadocia, Ethiopia, Nile, Athens, Stonehenge…" aria-label="Search packages">
 <div class="filters" id="filters"></div><div class="grid" id="grid"></div>
 <p id="empty" hidden>No demo packages match that search.</p></section>
 
@@ -90,6 +104,7 @@ footer{background:#111827;color:#d1d5db;padding:34px 20px}footer div{max-width:1
 <label><input type="checkbox" name="choice" value="Nile Egypt">Nile Egypt</label>
 <label><input type="checkbox" name="choice" value="Athens">Athens</label>
 <label><input type="checkbox" name="choice" value="Stonehenge">Stonehenge</label>
+<label><input type="checkbox" name="choice" value="Marbella">Marbella</label>
 <label><input type="checkbox" name="choice" value="Beach/spa">Beach / spa</label>
 <label><input type="checkbox" name="choice" value="Sports event">Sports event</label>
 <label><input type="checkbox" name="choice" value="Reunion dinner">Reunion dinner</label>
@@ -114,13 +129,14 @@ const packages=[
 {id:6,img:"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",alt:"Beach at sunset",title:"Beach & Spa Reset",cat:"relaxation",place:"Destination by enquiry",art:"linear-gradient(135deg,#0e7490,#2dd4bf)",blurb:"Rest first: beach, spa and unhurried days built around recovery.",points:["Wellness-focused stays","Minimal transfers where possible","Celebration touches on request"]},
 {id:7,img:"https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?auto=format&fit=crop&w=1200&q=80",alt:"Historic mosque and heritage architecture",title:"Heritage & Faith Journeys",cat:"heritage",place:"Ararat, Ethiopia, Egypt, Türkiye, Greece & beyond",art:"linear-gradient(135deg,#581c87,#b45309)",blurb:"Purposeful travel to places of story, faith and ancient history.",points:["Research-led itineraries","Respectful local guiding","Group or private options"]},
 {id:8,img:"https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1200&q=80",alt:"Football stadium",title:"Sports Event Packages",cat:"sports",place:"Event by enquiry",art:"linear-gradient(135deg,#7f1d1d,#ea580c)",blurb:"Matchday and tournament travel shaped around the fixture you care about.",points:["Travel and stay planning","Group coordination","Ticket routes explained honestly in quote"]},
-{id:9,img:"https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80",alt:"Spa treatment",title:"Relaxation Escapes",cat:"relaxation",place:"Destination by enquiry",art:"linear-gradient(135deg,#155e75,#67e8f9)",blurb:"Slow travel for couples, friends and milestone groups who need a reset.",points:["Beach, spa or countryside","Flexible pace","No fixed dates in demo"]}
+{id:9,img:"https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80",alt:"Spa treatment",title:"Relaxation Escapes",cat:"relaxation",place:"Destination by enquiry",art:"linear-gradient(135deg,#155e75,#67e8f9)",blurb:"Slow travel for couples, friends and milestone groups who need a reset.",points:["Beach, spa or countryside","Flexible pace","No fixed dates in demo"]},
+{id:10,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Marbella_-_Puerto_Ban%C3%BAs_06.jpg?width=1200",alt:"Puerto Banús marina in Marbella, Spain",title:"Marbella — Sunshine & Scenery",cat:"relaxation",place:"Marbella, Spain",art:"linear-gradient(135deg,#0e7490,#f59e0b)",blurb:"Founder-inspired demo: Old Town lanes, beaches, Puerto Banús and Sierra Blanca views — for relaxation and milestone celebrations in the sunshine.",points:["Old Town: Plaza de los Naranjos, flower-pot lanes and tapas","Beaches, promenade and Puerto Banús marina evenings","Sierra Blanca scenery and viewpoints","Day-trip ideas by enquiry: Ronda, Gibraltar or Málaga","Fits anniversaries, reunions, mates trips and Turning 50 celebrations","Demo only — no hotel partnership, price, date or availability claimed"]}
 ];
 const cats=[["all","All"],["milestone","Milestones"],["heritage","Heritage"],["sports","Sports"],["relaxation","Relaxation"]];
 let active="all";const grid=document.getElementById('grid'),filters=document.getElementById('filters'),search=document.getElementById('search');
 filters.innerHTML=cats.map(([v,l])=>`<button data-cat="${v}" class="${v==='all'?'active':''}">${l}</button>`).join('');
 document.getElementById('packageSelect').innerHTML=packages.map(p=>`<option>${p.title}</option>`).join('')+'<option>Something bespoke</option>';
-function render(){const q=search.value.toLowerCase();const order={heritage:0,sports:1,relaxation:2,milestone:3};const list=[...packages].sort((a,b)=>order[a.cat]-order[b.cat]).filter(p=>(active==='all'||p.cat===active)&&(p.title+' '+p.place+' '+p.blurb).toLowerCase().includes(q));
+function render(){const q=search.value.toLowerCase();const order={heritage:0,sports:1,relaxation:2,milestone:3};const list=[...packages].sort((a,b)=>order[a.cat]-order[b.cat]).filter(p=>(active==='all'||p.cat===active)&&(p.title+' '+p.place+' '+p.blurb+' '+p.points.join(' ')).toLowerCase().includes(q));
 grid.innerHTML=list.map(p=>`<article class="card"><div class="art"><img src="${p.img}" alt="${p.alt}" loading="lazy" onerror="this.style.display='none'"><span>${p.place.split(',')[0]}</span></div><section><div class="tag">${p.id===1?"★ Featured special • milestone":p.cat}</div><h3>${p.title}</h3><p>${p.blurb}</p><p class="price">Price on enquiry — demo only</p><button class="btn" onclick="showDetail(${p.id})">View demo details</button></section></article>`).join('');
 document.getElementById('empty').hidden=list.length>0}
 filters.onclick=e=>{if(!e.target.dataset.cat)return;active=e.target.dataset.cat;[...filters.children].forEach(b=>b.classList.toggle('active',b.dataset.cat===active));render()};
