@@ -22,7 +22,7 @@ input,select,textarea{width:100%;padding:12px;border:1px solid #cbd5e1;border-ra
 .card{background:#fff;border:1px solid #e7dfd2;border-radius:22px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.06)}
 .art{position:relative;height:210px;overflow:hidden;background:#ddd}.art img{width:100%;height:100%;object-fit:cover;display:block}.art span{position:absolute;left:16px;bottom:14px;color:#fff;font-family:Georgia,serif;font-size:28px;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.7)}dialog img{width:100%;height:240px;object-fit:cover;border-radius:16px}
 .card section{padding:18px}.tag{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#0f766e;font-weight:800}
-.price{font-weight:800;color:#7c2d12}.card button{margin-top:12px}
+.price{font-weight:800;color:#7c2d12}.featured{background:linear-gradient(120deg,#fff7ed,#ecfdf5);border:1px solid #fed7aa;border-radius:22px;padding:22px;margin:22px 0}.badge{display:inline-block;background:#7c2d12;color:#fff;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.card button{margin-top:12px}
 dialog{border:0;border-radius:22px;max-width:620px;width:calc(100% - 32px);padding:28px}dialog::backdrop{background:rgba(0,0,0,.55)}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}.panel{background:#fff;border-radius:22px;padding:24px;border:1px solid #e7dfd2}
 label{display:block;font-weight:700;margin:14px 0 6px}.note{background:#fff7ed;border:1px solid #fed7aa;padding:16px;border-radius:16px}
@@ -33,26 +33,27 @@ footer{background:#111827;color:#d1d5db;padding:34px 20px}footer div{max-width:1
 <header><div class="nav"><div class="brand">Ararat <span>&amp; Beyond</span> Travels</div>
 <nav><a href="#packages">Packages</a><a href="#how">How it works</a><a href="#about">About</a><a href="#enquiry">Enquiry demo</a></nav></div></header>
 
-<section class="hero"><div><span class="pill">Turning 50 in 2027 • bespoke packages</span>
-<h1>Milestone journeys,<br>made personal.</h1>
-<p style="font-size:19px;max-width:680px">Heritage, celebration, sport and relaxation packages designed around you — currently in demo while partner arrangements are finalised.</p>
+<section class="hero"><div><span class="pill">Bespoke heritage • sport • relaxation • milestones</span>
+<h1>Journeys with meaning,<br>made personal.</h1>
+<p style="font-size:19px;max-width:680px">Heritage, sporting events, relaxation and milestone celebrations — designed around your personality, achievements and the occasion. Currently in demo while partner arrangements are finalised.</p>
 <p><a class="btn" href="#packages">Browse demo packages</a> <a class="btn alt" href="#enquiry">Try the enquiry form</a></p></div></section>
 
 <main>
 <section id="packages"><p class="tag">Demo package ideas</p><h2 style="font-size:36px;margin:6px 0">Choose a starting point</h2>
 <p>Prices and dates are intentionally not shown in this demo. Every package would be quoted individually once trading arrangements are confirmed.</p>
+<div class="featured"><span class="badge">Featured special package</span><h3 style="margin:10px 0 6px">Turning 50 — Golden 50 in Cappadocia</h3><p style="margin:0">One special package among many. Turning 50 in 2027 is a real moment for Abiye and many of his mates, so it stands out here — without defining every journey. Your milestone might be different, and that is exactly how it should be.</p></div>
 <input id="search" type="search" placeholder="Search Cappadocia, Ethiopia, Nile, Athens, Stonehenge…" aria-label="Search packages">
 <div class="filters" id="filters"></div><div class="grid" id="grid"></div>
 <p id="empty" hidden>No demo packages match that search.</p></section>
 
 <section id="how" style="margin-top:56px"><h2>How it will work</h2><div class="two">
-<div class="panel"><h3>1. Tell us the occasion</h3><p>Birthday, heritage journey, sporting event, family celebration or a proper reset.</p></div>
+<div class="panel"><h3>1. Tell us the occasion</h3><p>Heritage journey, sporting event, anniversary, achievement, family celebration, landmark birthday or a proper reset.</p></div>
 <div class="panel"><h3>2. We shape the package</h3><p>Route, pace, stays and experiences tailored to your group and budget.</p></div>
 <div class="panel"><h3>3. Quote before commitment</h3><p>Clear written quote and terms before any booking. Financial protection arrangements will be stated accurately once a partner/host is confirmed.</p></div>
 </div></section>
 
 <section id="about" style="margin-top:56px" class="panel"><p class="tag">About the demo</p><h2>Built by Abiye Lawson</h2>
-<p>Ararat &amp; Beyond Travels is being developed as a bespoke-packages travel agency, led by milestone celebrations — especially turning 50 in 2027 — alongside heritage sites, sports events and relaxation.</p>
+<p>Ararat &amp; Beyond Travels is being developed as a bespoke-packages travel agency for heritage sites, sports events, relaxation and milestone celebrations. Milestones differ by personality and achievement — a graduation, promotion, anniversary, reunion or a landmark birthday — so each package starts with what the moment means to you.</p>
 <p class="note"><strong>Honest status:</strong> this is a functionality demo only. The business is not yet trading through this website, and no ATOL, ABTA, price, date or availability claim is made here.</p></section>
 
 <section id="enquiry" style="margin-top:56px" class="panel"><p class="tag">Enquiry form demo</p><h2>Start an enquiry</h2>
@@ -71,22 +72,22 @@ footer{background:#111827;color:#d1d5db;padding:34px 20px}footer div{max-width:1
 <dialog id="dialog"><button onclick="dialog.close()" style="float:right" aria-label="Close">✕</button><div id="detail"></div></dialog>
 <script>
 const packages=[
-{id:1,img:"https://images.unsplash.com/photo-1641128324972-af3212f0f6bd?auto=format&fit=crop&w=1200&q=80",alt:"Hot air balloons over Cappadocia",title:"Golden 50 in Cappadocia",cat:"milestone",place:"Cappadocia, Türkiye",art:"linear-gradient(135deg,#9a3412,#f59e0b)",blurb:"A landmark birthday among cave hotels, valleys and sunrise skies.",points:["Birthday celebration planning","Heritage and landscape touring","Pace tailored to your group"]},
-{id:2,img:"https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1200&q=80",alt:"Acacia tree at sunset in Ethiopia",title:"50 & Thankful — Ethiopia",cat:"milestone",place:"Ethiopia",art:"linear-gradient(135deg,#14532d,#ca8a04)",blurb:"A reflective milestone journey shaped around heritage, faith and gratitude.",points:["Historic and cultural highlights","Meaningful celebration moments","Local experiences to be confirmed in quote"]},
-{id:3,img:"https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=1200&q=80",alt:"Pyramid and Sphinx in Egypt",title:"Nile 50th — Egypt",cat:"milestone",place:"Egypt & the Nile",art:"linear-gradient(135deg,#164e63,#d97706)",blurb:"Ancient wonders and river time for a fiftieth worth remembering.",points:["Pyramids and museum options","Nile cruising options","Celebration dinner planning"]},
-{id:4,img:"https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=1200&q=80",alt:"Parthenon in Athens",title:"Athens at 50",cat:"milestone",place:"Athens, Greece",art:"linear-gradient(135deg,#1d4ed8,#38bdf8)",blurb:"Classical Athens with food, views and time to celebrate properly.",points:["Acropolis-focused touring","Neighbourhood food experiences","Optional island extension"]},
+{id:1,img:"https://images.unsplash.com/photo-1641128324972-af3212f0f6bd?auto=format&fit=crop&w=1200&q=80",alt:"Hot air balloons over Cappadocia",title:"Golden 50 in Cappadocia",cat:"milestone",place:"Cappadocia, Türkiye",art:"linear-gradient(135deg,#9a3412,#f59e0b)",blurb:"Our featured special package: a landmark 50th among cave hotels, valleys and sunrise skies — made for mates, family and a milestone worth marking well.",points:["Birthday celebration planning","Heritage and landscape touring","Pace tailored to your group"]},
+{id:2,img:"https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1200&q=80",alt:"Acacia tree at sunset in Ethiopia",title:"Ethiopia — Heritage & Gratitude",cat:"heritage",place:"Ethiopia",art:"linear-gradient(135deg,#14532d,#ca8a04)",blurb:"A reflective journey shaped around heritage, faith and gratitude — for any meaningful milestone, or simply to go deeper.",points:["Historic and cultural highlights","Meaningful celebration moments","Local experiences to be confirmed in quote"]},
+{id:3,img:"https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=1200&q=80",alt:"Pyramid and Sphinx in Egypt",title:"Egypt & the Nile — Ancient Wonders",cat:"heritage",place:"Egypt & the Nile",art:"linear-gradient(135deg,#164e63,#d97706)",blurb:"Ancient wonders and river time, at a pace that lets the history land.",points:["Pyramids and museum options","Nile cruising options","Celebration moments on request"]},
+{id:4,img:"https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=1200&q=80",alt:"Parthenon in Athens",title:"Athens — Classical City Escape",cat:"heritage",place:"Athens, Greece",art:"linear-gradient(135deg,#1d4ed8,#38bdf8)",blurb:"Classical Athens with food, views and time to enjoy it properly.",points:["Acropolis-focused touring","Neighbourhood food experiences","Optional island extension"]},
 {id:5,img:"https://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge2007_07_30.jpg?width=1200",alt:"Stonehenge",title:"Stonehenge & Salisbury Weekend",cat:"heritage",place:"Wiltshire, England",art:"linear-gradient(135deg,#365314,#a3a380)",blurb:"A close-to-home heritage weekend without long-haul travel.",points:["Stonehenge and Salisbury","Gentle pace","Good for mixed-age groups"]},
 {id:6,img:"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",alt:"Beach at sunset",title:"Beach & Spa Reset",cat:"relaxation",place:"Destination by enquiry",art:"linear-gradient(135deg,#0e7490,#2dd4bf)",blurb:"Rest first: beach, spa and unhurried days built around recovery.",points:["Wellness-focused stays","Minimal transfers where possible","Celebration touches on request"]},
 {id:7,img:"https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?auto=format&fit=crop&w=1200&q=80",alt:"Historic mosque and heritage architecture",title:"Heritage & Faith Journeys",cat:"heritage",place:"Ararat, Ethiopia, Egypt, Türkiye, Greece & beyond",art:"linear-gradient(135deg,#581c87,#b45309)",blurb:"Purposeful travel to places of story, faith and ancient history.",points:["Research-led itineraries","Respectful local guiding","Group or private options"]},
 {id:8,img:"https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1200&q=80",alt:"Football stadium",title:"Sports Event Packages",cat:"sports",place:"Event by enquiry",art:"linear-gradient(135deg,#7f1d1d,#ea580c)",blurb:"Matchday and tournament travel shaped around the fixture you care about.",points:["Travel and stay planning","Group coordination","Ticket routes explained honestly in quote"]},
 {id:9,img:"https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80",alt:"Spa treatment",title:"Relaxation Escapes",cat:"relaxation",place:"Destination by enquiry",art:"linear-gradient(135deg,#155e75,#67e8f9)",blurb:"Slow travel for couples, friends and milestone groups who need a reset.",points:["Beach, spa or countryside","Flexible pace","No fixed dates in demo"]}
 ];
-const cats=[["all","All"],["milestone","Turning 50"],["heritage","Heritage"],["sports","Sports"],["relaxation","Relaxation"]];
+const cats=[["all","All"],["milestone","Milestones"],["heritage","Heritage"],["sports","Sports"],["relaxation","Relaxation"]];
 let active="all";const grid=document.getElementById('grid'),filters=document.getElementById('filters'),search=document.getElementById('search');
 filters.innerHTML=cats.map(([v,l])=>`<button data-cat="${v}" class="${v==='all'?'active':''}">${l}</button>`).join('');
 document.getElementById('packageSelect').innerHTML=packages.map(p=>`<option>${p.title}</option>`).join('')+'<option>Something bespoke</option>';
-function render(){const q=search.value.toLowerCase();const list=packages.filter(p=>(active==='all'||p.cat===active)&&(p.title+' '+p.place+' '+p.blurb).toLowerCase().includes(q));
-grid.innerHTML=list.map(p=>`<article class="card"><div class="art"><img src="${p.img}" alt="${p.alt}" loading="lazy" onerror="this.style.display='none'"><span>${p.place.split(',')[0]}</span></div><section><div class="tag">${p.cat}</div><h3>${p.title}</h3><p>${p.blurb}</p><p class="price">Price on enquiry — demo only</p><button class="btn" onclick="showDetail(${p.id})">View demo details</button></section></article>`).join('');
+function render(){const q=search.value.toLowerCase();const order={heritage:0,sports:1,relaxation:2,milestone:3};const list=[...packages].sort((a,b)=>order[a.cat]-order[b.cat]).filter(p=>(active==='all'||p.cat===active)&&(p.title+' '+p.place+' '+p.blurb).toLowerCase().includes(q));
+grid.innerHTML=list.map(p=>`<article class="card"><div class="art"><img src="${p.img}" alt="${p.alt}" loading="lazy" onerror="this.style.display='none'"><span>${p.place.split(',')[0]}</span></div><section><div class="tag">${p.id===1?"★ Featured special • milestone":p.cat}</div><h3>${p.title}</h3><p>${p.blurb}</p><p class="price">Price on enquiry — demo only</p><button class="btn" onclick="showDetail(${p.id})">View demo details</button></section></article>`).join('');
 document.getElementById('empty').hidden=list.length>0}
 filters.onclick=e=>{if(!e.target.dataset.cat)return;active=e.target.dataset.cat;[...filters.children].forEach(b=>b.classList.toggle('active',b.dataset.cat===active));render()};
 search.oninput=render;
