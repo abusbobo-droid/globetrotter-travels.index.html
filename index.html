@@ -22,7 +22,7 @@ input,select,textarea{width:100%;padding:12px;border:1px solid #cbd5e1;border-ra
 .card{background:#fff;border:1px solid #e7dfd2;border-radius:22px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.06)}
 .art{position:relative;height:210px;overflow:hidden;background:#ddd}.art img{width:100%;height:100%;object-fit:cover;display:block}.art span{position:absolute;left:16px;bottom:14px;color:#fff;font-family:Georgia,serif;font-size:28px;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.7)}dialog img{width:100%;height:240px;object-fit:cover;border-radius:16px}
 .card section{padding:18px}.tag{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#0f766e;font-weight:800}
-.price{font-weight:800;color:#7c2d12}.featured{background:linear-gradient(120deg,#fff7ed,#ecfdf5);border:1px solid #fed7aa;border-radius:22px;padding:22px;margin:22px 0}.badge{display:inline-block;background:#7c2d12;color:#fff;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.card button{margin-top:12px}
+.price{font-weight:800;color:#7c2d12}.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}.option{background:#fff;border:1px solid #fed7aa;border-radius:16px;padding:16px}.option h4{margin:0 0 6px}.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin-top:8px}.checks label{font-weight:600;margin:0}.checks input{width:auto;margin-right:8px}.featured{background:linear-gradient(120deg,#fff7ed,#ecfdf5);border:1px solid #fed7aa;border-radius:22px;padding:22px;margin:22px 0}.badge{display:inline-block;background:#7c2d12;color:#fff;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.card button{margin-top:12px}
 dialog{border:0;border-radius:22px;max-width:620px;width:calc(100% - 32px);padding:28px}dialog::backdrop{background:rgba(0,0,0,.55)}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}.panel{background:#fff;border-radius:22px;padding:24px;border:1px solid #e7dfd2}
 label{display:block;font-weight:700;margin:14px 0 6px}.note{background:#fff7ed;border:1px solid #fed7aa;padding:16px;border-radius:16px}
@@ -41,7 +41,27 @@ footer{background:#111827;color:#d1d5db;padding:34px 20px}footer div{max-width:1
 <main>
 <section id="packages"><p class="tag">Demo package ideas</p><h2 style="font-size:36px;margin:6px 0">Choose a starting point</h2>
 <p>Prices and dates are intentionally not shown in this demo. Every package would be quoted individually once trading arrangements are confirmed.</p>
-<div class="featured"><span class="badge">Featured special package</span><h3 style="margin:10px 0 6px">Turning 50 — Golden 50 in Cappadocia</h3><p style="margin:0">One special package among many. Turning 50 in 2027 is a real moment for Abiye and many of his mates, so it stands out here — without defining every journey. Your milestone might be different, and that is exactly how it should be.</p></div>
+<div class="featured" id="turning-50"><span class="badge">Featured special package</span><h3 style="margin:10px 0 6px;font-size:28px">Turning 50 — match the celebration to the person</h3>
+<p>One special package among many. Turning 50 in 2027 is a real moment for Abiye and many of his mates, so it stands out here — without defining every journey. A 50th can be loud or quiet, grateful or adventurous, with mates, family, a partner, or solo. Pick the location, events and activities that fit your personality and what you have achieved — we shape the rest. <em>Demo only: no prices, dates or availability shown.</em></p>
+<h4>Locations to match you</h4><div class="options">
+<div class="option"><h4>🎈 Cappadocia, Türkiye</h4><p>Sunrise balloons, cave hotels, valleys. For the big-sky, once-in-a-lifetime moment.</p></div>
+<div class="option"><h4>🇪🇹 Ethiopia</h4><p>Heritage, faith and gratitude. For roots, reflection and thanksgiving.</p></div>
+<div class="option"><h4>🇪🇬 Egypt &amp; the Nile</h4><p>Pyramids, museums and river cruising. For ancient wonders at a golden pace.</p></div>
+<div class="option"><h4>🇬🇷 Athens, Greece</h4><p>Acropolis, food and island extensions. For culture lovers and city celebrators.</p></div>
+<div class="option"><h4>🇬🇧 Stonehenge &amp; Salisbury</h4><p>Close-to-home heritage weekend. For mixed-age groups, no long-haul.</p></div>
+<div class="option"><h4>🏖️ Beach &amp; spa</h4><p>Rest, wellness and unhurried days. For the reset you have earned.</p></div>
+<div class="option"><h4>🏟️ Sports event city</h4><p>Build the 50th around a match or tournament you love. Fixture by enquiry.</p></div>
+<div class="option"><h4>🏠 Home / reunion base</h4><p>A celebration stay near family and mates, with experiences layered in.</p></div>
+</div>
+<h4 style="margin-top:20px">Events &amp; activities to mix and match</h4><div class="options">
+<div class="option"><h4>Celebration events</h4><p>Reunion dinner • birthday party night • family celebration • mates' weekend • thanksgiving / faith moment • photo &amp; memory session</p></div>
+<div class="option"><h4>Adventure</h4><p>Balloon flight • guided hikes • boat / Nile cruise • stadium matchday • desert or valley touring</p></div>
+<div class="option"><h4>Heritage &amp; culture</h4><p>Historic sites • museums • local food • music • guided storytelling • Ararat &amp; ancient-history routes</p></div>
+<div class="option"><h4>Relaxation</h4><p>Spa treatments • beach days • slow mornings • wellness stays • solo reflection time</p></div>
+<div class="option"><h4>Who is it for?</h4><p>Solo reflection (1) • couple (2) • close mates (4–10) • family group (6–20) • larger reunion (20+, by enquiry)</p></div>
+<div class="option"><h4>Your style</h4><p>Quiet &amp; grateful • joyful &amp; social • adventurous • faith-led • achievement celebration • proper rest</p></div>
+</div>
+<p style="margin-top:16px"><a class="btn" href="#enquiry">Build my Turning 50 enquiry</a></p></div>
 <input id="search" type="search" placeholder="Search Cappadocia, Ethiopia, Nile, Athens, Stonehenge…" aria-label="Search packages">
 <div class="filters" id="filters"></div><div class="grid" id="grid"></div>
 <p id="empty" hidden>No demo packages match that search.</p></section>
@@ -63,6 +83,20 @@ footer{background:#111827;color:#d1d5db;padding:34px 20px}footer div{max-width:1
 <label>Email<input name="email" type="email" required autocomplete="email"></label>
 <label>Package<select name="package" id="packageSelect"></select></label>
 <label>Group size<input name="group" type="number" min="1" max="100" value="2"></label>
+<label>Turning 50 / milestone style<select name="style"><option>Not a milestone</option><option>Quiet &amp; grateful</option><option>Joyful &amp; social — mates</option><option>Family celebration</option><option>Faith / thanksgiving</option><option>Adventure</option><option>Relaxation / reset</option><option>Solo reflection</option><option>Sports event</option></select></label>
+<label>Preferred locations / activities (tick any)</label><div class="checks">
+<label><input type="checkbox" name="choice" value="Cappadocia balloons">Cappadocia balloons</label>
+<label><input type="checkbox" name="choice" value="Ethiopia heritage">Ethiopia heritage</label>
+<label><input type="checkbox" name="choice" value="Nile Egypt">Nile Egypt</label>
+<label><input type="checkbox" name="choice" value="Athens">Athens</label>
+<label><input type="checkbox" name="choice" value="Stonehenge">Stonehenge</label>
+<label><input type="checkbox" name="choice" value="Beach/spa">Beach / spa</label>
+<label><input type="checkbox" name="choice" value="Sports event">Sports event</label>
+<label><input type="checkbox" name="choice" value="Reunion dinner">Reunion dinner</label>
+<label><input type="checkbox" name="choice" value="Faith/thanksgiving">Faith / thanksgiving</label>
+<label><input type="checkbox" name="choice" value="Adventure">Adventure</label>
+<label><input type="checkbox" name="choice" value="Family celebration">Family celebration</label>
+<label><input type="checkbox" name="choice" value="Solo reflection">Solo reflection</label></div>
 <label>What would make it special?<textarea name="notes" rows="4" placeholder="Occasion, interests, accessibility needs, rough timing…"></textarea></label>
 <p><button class="btn" type="submit">Preview demo enquiry</button></p></form>
 <div id="result" class="note" hidden></div></section>
@@ -72,7 +106,7 @@ footer{background:#111827;color:#d1d5db;padding:34px 20px}footer div{max-width:1
 <dialog id="dialog"><button onclick="dialog.close()" style="float:right" aria-label="Close">✕</button><div id="detail"></div></dialog>
 <script>
 const packages=[
-{id:1,img:"https://images.unsplash.com/photo-1641128324972-af3212f0f6bd?auto=format&fit=crop&w=1200&q=80",alt:"Hot air balloons over Cappadocia",title:"Golden 50 in Cappadocia",cat:"milestone",place:"Cappadocia, Türkiye",art:"linear-gradient(135deg,#9a3412,#f59e0b)",blurb:"Our featured special package: a landmark 50th among cave hotels, valleys and sunrise skies — made for mates, family and a milestone worth marking well.",points:["Birthday celebration planning","Heritage and landscape touring","Pace tailored to your group"]},
+{id:1,img:"https://images.unsplash.com/photo-1641128324972-af3212f0f6bd?auto=format&fit=crop&w=1200&q=80",alt:"Hot air balloons over Cappadocia",title:"Golden 50 in Cappadocia",cat:"milestone",place:"Cappadocia, Türkiye",art:"linear-gradient(135deg,#9a3412,#f59e0b)",blurb:"Our featured special package: a landmark 50th among cave hotels, valleys and sunrise skies — made for mates, family and a milestone worth marking well.",points:["Locations: Cappadocia balloons, Ethiopia heritage, Nile Egypt, Athens, Stonehenge, beach/spa, sports-event city, home/reunion base","Events: reunion dinner, family celebration, thanksgiving/faith moment, mates weekend, solo reflection","Activities: balloon flight, heritage touring, Nile cruise, matchday, spa, food, adventure or relaxation","Group sizes: solo, couple, close mates 4–10, family 6–20, larger reunion by enquiry","Pace and style tailored to personality and achievement"]},
 {id:2,img:"https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1200&q=80",alt:"Acacia tree at sunset in Ethiopia",title:"Ethiopia — Heritage & Gratitude",cat:"heritage",place:"Ethiopia",art:"linear-gradient(135deg,#14532d,#ca8a04)",blurb:"A reflective journey shaped around heritage, faith and gratitude — for any meaningful milestone, or simply to go deeper.",points:["Historic and cultural highlights","Meaningful celebration moments","Local experiences to be confirmed in quote"]},
 {id:3,img:"https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=1200&q=80",alt:"Pyramid and Sphinx in Egypt",title:"Egypt & the Nile — Ancient Wonders",cat:"heritage",place:"Egypt & the Nile",art:"linear-gradient(135deg,#164e63,#d97706)",blurb:"Ancient wonders and river time, at a pace that lets the history land.",points:["Pyramids and museum options","Nile cruising options","Celebration moments on request"]},
 {id:4,img:"https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=1200&q=80",alt:"Parthenon in Athens",title:"Athens — Classical City Escape",cat:"heritage",place:"Athens, Greece",art:"linear-gradient(135deg,#1d4ed8,#38bdf8)",blurb:"Classical Athens with food, views and time to enjoy it properly.",points:["Acropolis-focused touring","Neighbourhood food experiences","Optional island extension"]},
