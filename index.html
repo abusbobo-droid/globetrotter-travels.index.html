@@ -74,6 +74,17 @@ table.compare{width:100%;border-collapse:collapse;background:#fff;border-radius:
 table.compare th,table.compare td{padding:14px;border-bottom:1px solid #eee5d8;text-align:left;vertical-align:top}
 table.compare th{background:#0f766e;color:#fff}
 @media(max-width:900px){.lanes{grid-template-columns:1fr}table.compare{font-size:14px}}
+
+.tour-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+.tour-card{background:linear-gradient(180deg,#fff,#f7f3ec);border:1px solid #e7dfd2;border-radius:20px;overflow:hidden;box-shadow:0 10px 28px rgba(23,32,42,.07)}
+.tour-head{position:relative;min-height:132px;display:flex;align-items:flex-end;padding:18px;color:#fff;background-size:cover;background-position:center}
+.tour-head::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,51,68,.05),rgba(8,51,68,.82))}
+.tour-head>*{position:relative;z-index:1}.tour-head h3{margin:0;font-family:Georgia,serif;font-size:28px;line-height:1.1}
+.tour-head p{margin:6px 0 0;font-size:14px;font-weight:650}
+.tour-body{padding:16px}.tour-body .widget-box{margin-top:0;min-height:150px;background:#fff;border:1px dashed #cbd5e1;border-radius:16px;padding:10px;overflow:hidden}
+.tour-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.tour-meta span{background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;border-radius:999px;padding:5px 10px;font-size:13px;font-weight:800}
+.tour-fallback{margin-top:18px}
+@media(max-width:820px){.tour-grid{grid-template-columns:1fr}}
 </style></head><body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="demo">DEMO — Ararat &amp; Beyond Travels is not yet trading. No bookings or payments are taken on this site.</div>
@@ -93,7 +104,7 @@ table.compare th{background:#0f766e;color:#fff}
 <p>Start with Ararat, then choose the lane that fits. Who you contract with, who takes payment and what protection applies is stated before you click or pay — never discovered afterwards. <strong>This demo is not yet trading: no Ararat booking or payment can be made here.</strong></p>
 <div class="lanes">
 <article class="lane" id="plan"><span class="badge">Lane A · Bespoke</span><h3>Plan it for me</h3><p>Heritage journeys, sports events, relaxation, milestones and Turning 50 celebrations, shaped personally around your group.</p><p class="who"><strong>When trading:</strong> enquiry → written quote → booking through the confirmed host/supplier route. Payment goes to the host/supplier, never a personal account. Protection wording will be confirmed per booking type.</p><p><a class="btn" href="#enquiry">Try the enquiry demo</a></p></article>
-<article class="lane b" id="partner-search"><span class="badge">Lane B · Book it yourself (Ad)</span><h3>Book it yourself</h3><p>Search partner flights and tours inside Ararat. You leave this site to finish booking with the named provider.</p><p class="who"><strong>Contract &amp; payment:</strong> with the provider shown, not Ararat. Changes and refunds are under that provider's terms. <strong>Ararat may earn affiliate commission.</strong></p><p><a class="btn" href="#partner-white-label">Ararat flight search (Ad)</a> <a class="btn alt" href="#partner-flights">Partner flight search (Ad)</a> <a class="btn alt" href="#partner-tours">Partner tours (Ad)</a></p></article>
+<article class="lane b" id="partner-search"><span class="badge">Lane B · Book it yourself (Ad)</span><h3>Book it yourself</h3><p>Search partner flights and tours inside Ararat. You leave this site to finish booking with the named provider.</p><p class="who"><strong>Contract &amp; payment:</strong> with the provider shown, not Ararat. Changes and refunds are under that provider's terms. <strong>Ararat may earn affiliate commission.</strong></p><p><a class="btn" href="#partner-white-label">Ararat flight search (Ad)</a> <a class="btn alt" href="#partner-tours">Partner tours (Ad)</a></p></article>
 <article class="lane c"><span class="badge">Lane C · Get ideas first</span><h3>Get ideas first</h3><p>Browse heritage, sport, relaxation, milestone and Marbella package ideas. No invented prices, dates or availability.</p><p class="who"><strong>No booking in this lane.</strong> Every idea leads to two doors: “Plan this for me” or, where relevant, partner search (Ad).</p><p><a class="btn" href="#packages">Browse package ideas</a></p></article>
 </div>
 
@@ -150,22 +161,26 @@ table.compare th{background:#0f766e;color:#fff}
 <p id="empty" hidden aria-live="polite">No demo packages match that search.</p><noscript><div class="note"><strong>JavaScript is off.</strong> Demo packages include: Golden 50 in Cappadocia, Ethiopia Heritage &amp; Gratitude, Egypt &amp; the Nile, Athens, Stonehenge &amp; Salisbury, Beach &amp; Spa Reset, Heritage &amp; Faith, Sports Events, Relaxation Escapes Marbella Sunshine &amp; Scenery and Ghana Heritage, Culture &amp; Homecoming. Turn JavaScript on to filter, view details and preview an enquiry. This site is a demo and not yet trading.</div></noscript></section>
 
 <section id="partner-white-label" class="widget-panel"><p class="tag">Lane B · Book it yourself (Ad) · Ararat flight search · Travelpayouts white label · demo</p><h2>Ararat flight search (Ad)</h2>
-<p class="note"><strong>Search here, finish booking with the provider shown.</strong> This white-label flight search is provided through Travelpayouts inside Ararat &amp; Beyond Travels. Results appear below; when you select a flight, you will leave this site and book and pay the airline or agency shown, under that provider's terms — your contract, payment, confirmation, changes and refunds are with that provider, not Ararat. <strong>We may earn commission if you book.</strong> Prices currently display in USD — check baggage, airports, times, final currency and cancellation terms carefully before paying. Ararat is not yet trading and takes no booking or payment here. Want a bespoke Ararat itinerary instead? Use the enquiry demo below.</p>
+<p class="note"><strong>Search here, finish booking with the provider shown.</strong> This white-label flight search is provided through Travelpayouts inside Ararat &amp; Beyond Travels. Results appear below; when you select a flight, you will leave this site and book and pay the airline or agency shown, under that provider's terms — your contract, payment, confirmation, changes and refunds are with that provider, not Ararat. <strong>We may earn commission if you book.</strong> Prices are set to GBP — check baggage, airports, times, final currency and cancellation terms carefully before paying. Ararat is not yet trading and takes no booking or payment here. Want a bespoke Ararat itinerary instead? Use the enquiry demo below.</p>
 <div class="widget-box"><div id="tpwl-search"></div><div id="tpwl-tickets"></div></div>
 <noscript><p class="note">Turn JavaScript on to load the Ararat flight search widget.</p></noscript></section>
 
-<section id="partner-flights" class="widget-panel"><p class="tag">Lane B · Book it yourself (Ad) · Partner flight search · Travelpayouts / Aviasales · demo</p><h2>Partner flight search (Ad)</h2>
-<p class="note"><strong>You will finish booking with the provider shown.</strong> This flight search (prices in GBP) is provided through Aviasales via Travelpayouts. When you select a flight, you will leave Ararat &amp; Beyond Travels and book and pay the airline or agency shown, under that provider's terms — your contract, payment, confirmation, changes and refunds are with that provider, not Ararat. <strong>We may earn commission if you book.</strong> Check baggage, airports, times, final currency and cancellation terms carefully before paying. Ararat is not yet trading and takes no booking or payment here. Want a bespoke Ararat itinerary instead? Use the enquiry demo below.</p>
-<div class="widget-box"><script async src="https://tpscr.com/content?currency=gbp&trs=627457&shmarker=832092&show_hotels=false&powered_by=true&locale=en&searchUrl=www.aviasales.com%2Fsearch&primary_override=%230f766e&color_button=%230f766e&color_icons=%230f766e&dark=%23262626&light=%23FFFFFF&secondary=%23FFFFFF&special=%23C4C4C4&color_focused=%230f766e&border_radius=14&plain=true&promo_id=7879&campaign_id=100" charset="utf-8"></script></div>
-<p>If the widget does not load, you can visit <a href="https://www.aviasales.com/" rel="sponsored noopener">Aviasales (Ad)</a> directly — the same provider terms and commission disclosure above apply.</p><noscript><p class="note">Turn JavaScript on to load the partner flight search widget.</p></noscript></section>
 
 <section id="partner-tours" class="widget-panel"><p class="tag">Lane B · Book it yourself (Ad) · Partner tours · Travelpayouts / Klook · demo</p><h2>Partner tours (Ad) — you will finish booking on Klook</h2>
-<p class="note"><strong>Ararat does not take payment for these tours.</strong> When you choose an activity, you will leave this site and book and pay <strong>Klook</strong> directly, under Klook's terms — your contract, payment, confirmation, changes and refunds are with Klook, not Ararat &amp; Beyond Travels. <strong>We may earn commission from Travelpayouts if you book.</strong> Prices are set to GBP; please check the final price and currency, availability, meeting point and cancellation terms on Klook before paying. Ararat is not yet trading. Want a bespoke Ararat itinerary instead? Use the enquiry demo below.</p>
-<h3>Marbella tours &amp; activities (Ad)</h3>
-<div class="widget-box"><script async src="https://tpscr.com/content?currency=GBP&trs=627457&shmarker=832092&locale=en&city_id=40032&category=2&amount=3&powered_by=true&campaign_id=137&promo_id=4497" charset="utf-8"></script></div>
-<h3>Athens tours &amp; activities (Ad)</h3>
-<div class="widget-box"><script async src="https://tpscr.com/content?currency=GBP&trs=627457&shmarker=832092&locale=en&city_id=154&category=1&amount=3&powered_by=true&campaign_id=137&promo_id=4497" charset="utf-8"></script></div>
-<p>If the widgets do not load, you can visit <a href="https://www.klook.com/" rel="sponsored noopener">Klook (Ad)</a> directly — the same provider terms and commission disclosure above apply.</p><noscript><p class="note">Turn JavaScript on to load the partner tours widgets.</p></noscript></section>
+<p class="note"><strong>Ararat does not take payment for these tours.</strong> Unlike flights, Travelpayouts White Label is flight-search only, so tours stay as clearly labelled partner widgets: when you choose an activity, you will leave this site and book and pay <strong>Klook</strong> directly, under Klook's terms — your contract, payment, confirmation, changes and refunds are with Klook, not Ararat &amp; Beyond Travels. <strong>We may earn commission from Travelpayouts if you book.</strong> Prices are set to GBP; please check the final price and currency, availability, meeting point and cancellation terms on Klook before paying. Ararat is not yet trading. Want a bespoke Ararat itinerary instead? Use the enquiry demo below.</p>
+<div class="tour-grid">
+<article class="tour-card" aria-labelledby="marbella-tours-title">
+<div class="tour-head" style="background-image:url('https://commons.wikimedia.org/wiki/Special:FilePath/Plaza_De_Los_Naranjos,_Marbella.jpg?width=800')"><div><h3 id="marbella-tours-title">Marbella tours &amp; activities (Ad)</h3><p>Old Town, coast, Ronda and day trips via Klook</p></div></div>
+<div class="tour-body"><p class="tour-meta"><span>GBP</span><span>Book on Klook</span><span>Commission may be earned</span></p>
+<div class="widget-box"><script async src="https://tpscr.com/content?currency=GBP&trs=627457&shmarker=832092&locale=en&city_id=40032&category=2&amount=3&powered_by=true&campaign_id=137&promo_id=4497" charset="utf-8"></script></div></div>
+</article>
+<article class="tour-card" aria-labelledby="athens-tours-title">
+<div class="tour-head" style="background-image:url('https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=800&q=60')"><div><h3 id="athens-tours-title">Athens tours &amp; activities (Ad)</h3><p>Acropolis, museums and sightseeing via Klook</p></div></div>
+<div class="tour-body"><p class="tour-meta"><span>GBP</span><span>Book on Klook</span><span>Commission may be earned</span></p>
+<div class="widget-box"><script async src="https://tpscr.com/content?currency=GBP&trs=627457&shmarker=832092&locale=en&city_id=154&category=1&amount=3&powered_by=true&campaign_id=137&promo_id=4497" charset="utf-8"></script></div></div>
+</article>
+</div>
+<p class="tour-fallback">If the widgets do not load, you can visit <a href="https://www.klook.com/" rel="sponsored noopener">Klook (Ad)</a> directly — the same provider terms and commission disclosure above apply.</p><noscript><p class="note">Turn JavaScript on to load the partner tours widgets.</p></noscript></section>
 
 <section id="how" style="margin-top:56px"><h2>How Lane A will work when trading</h2><div class="two">
 <div class="panel"><h3>1. Tell us the occasion</h3><p>Heritage journey, sporting event, anniversary, achievement, family celebration, landmark birthday or a proper reset.</p></div>
@@ -248,7 +263,7 @@ render();
  if(!sel||!out) return;
  const answers={
   bespoke:'<strong>Lane A — Plan it for me.</strong> This is where personal planning adds value. <a href="#enquiry" style="color:#fde68a;font-weight:700">Try the enquiry demo</a>.',
-  flight:'<strong>Lane B — Partner flight search (Ad).</strong> You will leave Ararat and book/pay the provider shown; Ararat may earn commission. <a href="#partner-flights" style="color:#fde68a;font-weight:700">Search partner flights (Ad)</a>.',
+  flight:'<strong>Lane B — Ararat flight search (Ad).</strong> Search and compare on Ararat, then leave to book/pay the provider shown; Ararat may earn commission. <a href="#partner-white-label" style="color:#fde68a;font-weight:700">Search flights on Ararat (Ad)</a>.',
   tour:'<strong>Lane B — Partner tours (Ad).</strong> You will finish booking and payment on Klook; Ararat may earn commission. <a href="#partner-tours" style="color:#fde68a;font-weight:700">Search partner tours (Ad)</a>.',
   ideas:'<strong>Lane C — Get ideas first.</strong> Browse package ideas first, then choose Lane A or B. <a href="#packages" style="color:#fde68a;font-weight:700">Browse package ideas</a>.',
   price:'<strong>Start in Lane B (Ad)</strong> for a quick partner price check, or Lane A if you want the trip built properly. <a href="#partner-search" style="color:#fde68a;font-weight:700">See both doors</a>.'
